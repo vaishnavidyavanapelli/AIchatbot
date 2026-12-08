@@ -7,7 +7,7 @@ The AI FAQ Chatbot is a Python-based application that automatically answers freq
 - Interactive chatbot interface.
 - Automatically answers frequently asked questions.
 - Uses NLP to understand user queries.
-- Retrieves relevant answers from an FAQ dataset.
+- Retrieves relevant answers from an FAQ dataset. 
 - Provides instant responses to users.
 - User-friendly interface built with Streamlit.
 
